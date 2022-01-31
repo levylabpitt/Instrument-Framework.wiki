@@ -1,18 +1,25 @@
-6341: Instrument/Remote Control default
+## Default
+* 6341: Instrument/Remote Control default
+## TemperHum
+* 10023: TemperHum
 
-10023: TemperHum
+## Control Experiment
+* 15213: Control Experiment
 
-15213: Control Experiment
+## Oxford Magnets
+* 21212: OI1820
+* 21213: OIVRM
 
-21212: OI1820
-21213: OIVRM
+## Multichannel Lock-In
+* 29170: Multichannel Lock-In
 
-29170: Multichannel Lock-In
+## Quantum Design Cryostats
+* 29171: PPMS1
+* 29172: PPMS2
+* 29173: PPMS3
 
-29171: PPMS1
-29172: PPMS2
-29173: PPMS3
+## Montana Cryostats
+* 55446: Montana Cryostation (THz1)
 
-55446: Montana Cryostation (THz1)
-
-60625: RP100
+## Strain Cell
+* 60625: RP100
