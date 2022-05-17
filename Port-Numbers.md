@@ -21,5 +21,8 @@
 ## Montana Cryostats
 * 55446: Montana Cryostation (THz1)
 
+## Lasers
+* 55447: Element 2 (THz1)
+
 ## Strain Cell
 * 60625: RP100
