@@ -24,5 +24,8 @@
 ## Lasers
 * 55447: Element 2 (THz1)
 
+## Spectrometers
+* 55448: ASEQ LR1-B
+
 ## Strain Cell
 * 60625: RP100
