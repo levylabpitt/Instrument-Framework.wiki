@@ -1,10 +1,11 @@
 ## Default
 * 6341: Instrument/Remote Control default
+
 ## TemperHum
 * 10023: TemperHum
 
 ## Control Experiment
-* 15213: Control Experiment
+* 15213: Control Experiment (_Oakland_)
 
 ## Oxford Magnets
 * 21212: OI1820
@@ -17,6 +18,8 @@
 * 29171: PPMS1
 * 29172: PPMS2
 * 29173: PPMS3
+* 29174: PPMS4
+* 29270: Simulated PPMS
 
 ## Montana Cryostats
 * 55446: Montana Cryostation (THz1)
