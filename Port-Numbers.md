@@ -7,7 +7,7 @@
 * 10025: Leiden TC (Z Bridge)
 
 ## Control Experiment
-* 15213: Control Experiment (_Oakland_)
+* 15213: Control Experiment
 
 ## Oxford Magnets
 * 21212: OI1820
