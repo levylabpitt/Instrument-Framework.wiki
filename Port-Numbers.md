@@ -1,8 +1,9 @@
 ## Default
 * 6341: Instrument/Remote Control default
 
-## TemperHum
+## Temperature Control
 * 10023: TemperHum
+* 10024: Leiden TC
 
 ## Control Experiment
 * 15213: Control Experiment (_Oakland_)
