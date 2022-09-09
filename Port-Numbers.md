@@ -3,7 +3,8 @@
 
 ## Temperature Control
 * 10023: TemperHum
-* 10024: Leiden TC
+* 10024: Leiden TC (AVS47B)
+* 10025: Leiden TC (Z Bridge)
 
 ## Control Experiment
 * 15213: Control Experiment (_Oakland_)
