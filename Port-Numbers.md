@@ -23,14 +23,11 @@
 * 29174: PPMS4
 * 29270: Simulated PPMS
 
-## Montana Cryostats
-* 55446: Montana Cryostation (THz1)
-
-## Lasers
-* 55447: Element 2 (THz1)
-
-## Spectrometers
-* 55448: ASEQ LR1-B
+## THz1 Instruments
+* 55446: Montana (Cryostation)
+* 55447: Element 2 (Laser)
+* 55448: ASEQ LR1-B (USB Spectrometer)
+* 55449: b&h SPD System (TCSPC)
 
 ## Strain Cell
 * 60625: RP100
