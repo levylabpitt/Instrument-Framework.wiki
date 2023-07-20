@@ -31,3 +31,6 @@
 
 ## Strain Cell
 * 60625: RP100
+
+## Capacitance Cell
+* 60626: AH2500A
