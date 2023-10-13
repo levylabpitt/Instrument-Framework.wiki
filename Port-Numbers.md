@@ -3,18 +3,21 @@
 
 ## Temperature Control
 * 10023: TemperHum
-* 10024: Leiden TC (AVS47B)
-* 10025: Leiden TC (Z Bridge)
 
 ## Control Experiment
 * 15213: Control Experiment
 
-## Oxford Magnets
-* 21212: OI1820
-* 21213: OIVRM
+## Leiden DRs
+* 10024: Leiden TC (AVS47B)
+* 10025: Leiden TC (Z Bridge)
+* 10026: Leiden FP (GHS/MG/PT)
 
 ## Multichannel Lock-In
 * 29170: Multichannel Lock-In
+
+## Oxford Magnets
+* 21212: OI1820
+* 21213: OIVRM
 
 ## Quantum Design Cryostats
 * 29171: PPMS1
