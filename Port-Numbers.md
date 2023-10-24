@@ -1,3 +1,5 @@
+The Remote Control server listens for connections on a single port number. Examples of standard port numbers include SSH (22), HTTP (80), HTTPS (443), and [many others](https://en.wikipedia.org/wiki/List_of_TCP_and_UDP_port_numbers). Because there can be several Instrument Framework applications running simultaneously on a single computer, it is important for each application to have a unique port number. Below is a (hopefully comprehensive) list of port numbers used in the Levy Lab. When you develop a new application please choose a unique number and add it to the list below.
+
 ## Default
 * 6341: Instrument/Remote Control default
 
