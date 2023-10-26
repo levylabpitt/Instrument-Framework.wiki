@@ -1,3 +1,5 @@
+## Remote Control
+
 Instruments using the Instrument Framework are controlled externally by messages formatted using [JSON-RPC 2.0](https://www.jsonrpc.org/). The message contains a "method" to invoke and optional "params" needed to execute the method. For example:
 
 ```{"jsonrpc": "2.0", "method": "setMagnetField", "params": [9], "id": 1}```
