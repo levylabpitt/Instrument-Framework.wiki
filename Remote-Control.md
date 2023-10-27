@@ -16,6 +16,12 @@ The PPMS and Oxford 18T magnets use different method names, ```Set Magnet``` and
 
 Set Magnet.vi uses 4 parameters (params): ```Field (T)```, ```Rate (T/min)```, ```Axis [z,x,y]```, ```Mode [persistent, driven]```
 
+An example JSON-RPC request:
+
+```
+{"jsonrpc":"2.0","method":"setMagnetField","params":{"Field":0,"Rate":0,"Axis":"Z","Mode":"Persistent"},"id":"ac3caf5f75f9d4ed9b1bf5cd8a3812d2"}
+```
+
 ![image](https://github.com/levylabpitt/Instrument-Framework/assets/26659428/5cd9e11c-7c59-4eea-9a63-ebe03e9bd678)
 
 PPMS:Set Magnet.vi combines the first 3 using a typedef cluster, and ignores ```Axis```:
