@@ -1,4 +1,7 @@
 # Instrument Framework Abstract Methods
+
+The parameters below are written in the following format: `Name (Units) [datatype]`
+
 ## Cryostat
 ### Angle/Rotate
 Get Angle.vi:
@@ -58,10 +61,10 @@ Get Pressure.vi
 ### Temperature
 Get Temperature.vi
 - Return: `Temperature (K) [dbl], Status [str], Finished [bool]`
-- Params: `Channel (int)`
+- Params: `Channel [int]`
 
 Set Temperature
-- Params: `Temperature (K) [dbl], Rate (T/min) [dbl], Channel [int]
+- Params: `Temperature (K) [dbl], Rate (T/min) [dbl], Channel [int]`
 
 ![image](https://github.com/levylabpitt/Instrument-Framework/assets/26659428/e70096fe-bc2f-4bd2-9e59-6560ade14cf9)
 
