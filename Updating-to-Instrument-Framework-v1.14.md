@@ -8,6 +8,8 @@ Instrument Framework v1.14 has many changes that will break your existing projec
 
 ## Deleted Methods
 - `Get Client Type.vi`, `Write Client Type.vi`, and `Client Type` private data: these were used to choose Remote and Local connections...now leave up to the application code to distinguish
+- `GET ALL.vim`
+- `SET CONFIG.vim`
 
 ## Deleted Classes
 - `Instrument.VSource.lvclass`
