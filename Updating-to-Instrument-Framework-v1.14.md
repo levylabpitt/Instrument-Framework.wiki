@@ -23,7 +23,7 @@ Instrument Framework v1.14 has many changes that will break your existing projec
 
 ![image](https://github.com/levylabpitt/Instrument-Framework/assets/26659428/3a635113-5a4b-4253-8874-2d4f2135c426)
 
-#### Updating `X.Remote Client.vim`
+#### Updating `XX.Remote Client.vim`
 
 ![image](https://github.com/levylabpitt/Instrument-Framework/assets/26659428/b7684f26-75b5-4aaa-8cf1-0658d1dd0da8)
 
@@ -38,3 +38,9 @@ Instrument Framework v1.14 has many changes that will break your existing projec
 &darr;&darr;&darr;&darr;&darr;&darr;&darr;&darr;
 
 ![image](https://github.com/levylabpitt/Instrument-Framework/assets/26659428/500fabef-2e85-48f4-82a5-6fa9d52fde7e)
+
+## v1.13 hardware abstraction and v1.14 database logging
+
+Beginning in v1.13 communication with hardware was encouraged to be in `Instrument.XX.lvclass:process.vi`. In v1.14 it is **required** (`Open/Close Hardware.vi` will no longer be called by `Instrument.lvclass:process.vi`)
+
+Similarly, `Instrument.lvclass:process.vi` handled logging by periodically polling the instrument for its state. Going forward `Instrument.XX.lvclass:process.vi` should handle instrument polling and forwarding the hardware status to the parent (which will then forward the message to the Logger process.)
