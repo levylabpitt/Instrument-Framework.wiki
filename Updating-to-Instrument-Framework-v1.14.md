@@ -4,6 +4,7 @@ Instrument Framework v1.14 has many changes that will break your existing projec
 - `Remote Client.vim` &rarr; `RemoteClient.vi`
 - `Local Client.vim` &rarr; `LocalClient.vi`
 - `Instrument.MessageToProcess.vi` &rarr; `Instrument.sendMessageToProcess.vi`
+- `Instrument.LogPGSQL.vi` &rarr; `Indstrument.logToDatabase.vi`
 - `Variant to LV Data.vim` &rarr; `Variant to LV Data.vi` (deprecated in favor of `JSON-RPC.lvclass:JSON to LVdata.vim`)
 
 ## Deleted Methods
