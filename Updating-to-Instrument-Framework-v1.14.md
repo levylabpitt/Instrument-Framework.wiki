@@ -13,7 +13,7 @@ Instrument Framework v1.14 has many changes that will break your existing projec
 - `SET CONFIG.vim`
 
 ## Deleted Classes
-- `Instrument.VSource.lvclass`
+- ~~`Instrument.VSource.lvclass`~~
 
 ## Changed Methods
 #### `Get SMO RC Type.vi`
