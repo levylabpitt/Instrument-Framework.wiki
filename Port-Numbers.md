@@ -33,6 +33,7 @@ The Remote Control server listens for connections on a single port number. Examp
 * 55447: Element 2 (Laser)
 * 55448: ASEQ LR1-B (USB Spectrometer)
 * 55449: b&h SPD System (TCSPC)
+* 55450: Santec TSL 210
 
 ## Strain Cell
 * 60625: RP100
