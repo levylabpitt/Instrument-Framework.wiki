@@ -40,3 +40,7 @@ The Remote Control server listens for connections on a single port number. Examp
 
 ## Capacitance Bridge
 * 60626: AH2500A
+
+## Rotation Stages
+* 20001: Xeryon XRT-U
+* 20002: Attocube 3DR
