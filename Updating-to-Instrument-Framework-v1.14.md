@@ -40,14 +40,8 @@ Instrument Framework v1.14 has many changes that will break your existing projec
 
 ![image](https://github.com/levylabpitt/Instrument-Framework/assets/26659428/500fabef-2e85-48f4-82a5-6fa9d52fde7e)
 
-#### Update `Get SMO Name.vi`
-- Add field for "Vendor"
-
-![image](https://github.com/levylabpitt/Instrument-Framework/assets/26659428/b6304d94-32a5-4302-9039-2bac99b93a31)
-
-&darr;&darr;&darr;&darr;&darr;&darr;&darr;&darr;
-
-![image](https://github.com/levylabpitt/Instrument-Framework/assets/26659428/0b91198f-33b8-41ce-90a5-be8c5125ab86)
+~~#### Update `Get SMO Name.vi`~~
+~~- Add field for "Vendor"~~
 
 ## v1.13 hardware abstraction and v1.14 database logging
 
