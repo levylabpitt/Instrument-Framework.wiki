@@ -15,7 +15,7 @@ The Remote Control server listens for connections on a single port number. Examp
 * 10026: Leiden FP (GHS/MG/PT)
 
 ## Amplifiers
-29160: Krohn-Hite Model 7008
+* 29160: Krohn-Hite Model 7008
 
 ## Multichannel Lock-In
 * 29170: Multichannel Lock-In
