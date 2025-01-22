@@ -47,3 +47,6 @@ The Remote Control server listens for connections on a single port number. Examp
 ## Rotation Stages
 * 20001: Xeryon XRT-U
 * 20002: Attocube 3DR
+
+## Nanopositioner Stages
+* 20004: Attocube 311 [OptiCool]
