@@ -49,4 +49,4 @@ The Remote Control server listens for connections on a single port number. Examp
 * 20002: Attocube 3DR
 
 ## Nanopositioner Stages
-* 20004: Attocube 311 [OptiCool]
+* 68102: Attocube 311 [OptiCool]
