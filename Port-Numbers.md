@@ -15,7 +15,7 @@ The Remote Control server listens for connections on a single port number. Examp
 * 10026: Leiden FP (GHS/MG/PT)
 
 ## Amplifiers
-* 29160 + i: Krohn-Hite Model 7008 (where i = ith amplifier)
+* 29160 (+ _i_ ): Krohn-Hite Model 7008 (where _i_ = (0, 1, 2, ...) represents the _i_th amplifier)
 
 ## Multichannel Lock-In
 * 29170: Multichannel Lock-In
