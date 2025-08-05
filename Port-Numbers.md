@@ -8,6 +8,7 @@ The Remote Control server listens for connections on a single port number. Examp
 
 ## Control Experiment
 * 15213: Control Experiment
+* 15260: Transport Server
 
 ## Leiden DRs
 * 10024: Leiden TC (AVS47B)
