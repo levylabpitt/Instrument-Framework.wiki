@@ -30,6 +30,7 @@ The Remote Control server listens for connections on a single port number. Examp
 * 29172: PPMS2
 * 29173: PPMS3
 * 29174: OptiCool
+* 29175: PPMS-W-1
 * 29270: Simulated PPMS
 
 ## THz1 Instruments
