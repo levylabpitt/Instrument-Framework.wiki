@@ -20,6 +20,7 @@ The Remote Control server listens for connections on a single port number. Examp
 
 ## Multichannel Lock-In
 * 29170: Multichannel Lock-In
+* 29169: Multichannel Lock-In Streaming
 
 ## Oxford Magnets
 * 21212: OI1820
